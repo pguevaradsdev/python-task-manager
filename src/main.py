@@ -12,7 +12,6 @@ __Version__ = "1.1.0"
 __manteiner__ = "Pablo Guevara Da Silva"
 __status__ = "development"
 
-#imports
 import sys
 
 #importing local modules from the utils package
